@@ -1,0 +1,46 @@
+#register{
+    width: 100%;
+    height : auto ;
+    border: 2px solid rgb(10, 252, 6); 
+border-radius: 15px;
+margin-left: 8px;
+margin-top: 5px;
+background-color: rgb(47, 44, 44);
+
+}
+
+
+#use{
+color: rgb(22, 207, 19) ;
+
+}
+
+
+
+#btn2{
+    background-color : rgb(37, 208, 34) ;
+    color:aliceblue ;
+    width: 150px ;
+    height: 40px;
+    border-radius: 10px;
+}
+
+#car-row {
+    display : flex ;
+  gap: 350px;
+}
+
+#check{
+    height:  100px;
+    width: 300px;
+    border: 3px solid white;
+    padding-top: 0px;   
+    margin-bottom: 50px; 
+    box-shadow: 0 10px 20px  rgb(147, 151, 155);
+    border-radius: 15px;
+    
+}
+
+#status{
+    color: blanchedalmond;
+}

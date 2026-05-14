@@ -1,0 +1,41 @@
+#Data {
+    background-color: rgb(15, 14, 14);
+    height: auto;
+    width: 100%;
+    border: 3px solid rgb(222, 42, 222);
+    border-radius: 15px;
+
+    
+}
+
+#box1{
+    width: 300px;
+    height: auto;
+    border: 2px solid lightgoldenrodyellow;
+    padding-left: 40px;
+    margin-left: 50px;
+}
+button{
+    background-color: red;
+}
+
+#rh1{
+    color: blueviolet;
+}
+
+#rh2{
+    color: whitesmoke;
+    margin-left: 50px;
+    
+}
+
+#rbtn{
+    color: aliceblue;
+    border-radius: 8px;
+    height: 35px;
+    width: 90px;
+
+    border: 3px solid aliceblue;
+background-color: rgb(168,21 , 236);
+margin-left: 50px;
+}

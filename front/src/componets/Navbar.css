@@ -1,0 +1,32 @@
+body {
+    display: flex;
+
+}
+
+ul{
+    display: flex;
+        gap: 170px;
+        align-items: center;
+         text-decoration: underline;
+         background-color:black;
+         color: aliceblue;
+         height: 60px;
+         margin-bottom: 0;
+}
+
+#main{
+    text-transform: uppercase;
+   
+}
+
+#image{
+    width: 100%;
+    
+}
+
+#btn10{
+    background-color :antiquewhite;
+    border-radius: 13px;
+    height: 30px;
+    color: black;
+}
